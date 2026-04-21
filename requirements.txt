@@ -2,7 +2,7 @@ ahk==1.7.6
 ahk-binary==2023.9.0
 backoff==2.2.1
 openai==1.2.3
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 numpy==1.24.3
 tiktoken==0.5.1
 colorama
